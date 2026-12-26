@@ -4,7 +4,7 @@
 End-to-end data cleaning, unit economics, experiment readout, executive CFO memo, and interactive Power BI dashboard evaluating Zippto's night delivery launch (`00:00–03:59 IST`) and free-delivery experiment.
 
 ## Live Dashboard & Deliverables
-- **Power BI Dashboard:** `[PASTE_YOUR_PUBLIC_POWER_BI_LINK_HERE]`
+- **Power BI Dashboard:** (https://zippto-night-owl-analytics-aeulc3jrvi98ygj45ppyyp.streamlit.app/?embed_options=show_toolbar,show_padding,show_footer,dark_theme,show_colored_line)
 - **Power BI Source File:** `zippto_night_owl_dashboard.pbix`
 - **CFO Memo & Report PDF:** `zippto_night_owl_cfo_memo.pdf`
 - **Analysis Notebook:** Google Colab / `.ipynb` pipeline
