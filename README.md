@@ -6,7 +6,7 @@ End-to-end data cleaning, unit economics, experiment readout, executive CFO memo
 ## Live Dashboard & Deliverables
 - **Power BI Dashboard:** (https://zippto-night-owl-analytics-aeulc3jrvi98ygj45ppyyp.streamlit.app/?embed_options=show_toolbar,show_padding,show_footer,dark_theme,show_colored_line)
 - **Power BI Source File:** `zippto_night_owl_dashboard.pbix`
-- **CFO Memo & Report PDF:** `zippto_night_owl_cfo_memo.pdf`
+- **CFO Memo & Report PDF:** (https://drive.google.com/file/d/1HN_6qdZethsqEwQ5KP8BEN-5R2LcjblX/view?usp=drive_link)
 - **Analysis Notebook:** Google Colab / `.ipynb` pipeline
 
 ## Executive Summary (CFO Verdict)
